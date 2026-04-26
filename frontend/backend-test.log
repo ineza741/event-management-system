@@ -1,0 +1,179 @@
+Using launch settings from C:\Users\Darrly\source\repos\Event_management Final\Properties\launchSettings.json...
+Building...
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (135ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (235ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      
+      IF EXISTS
+          (SELECT *
+           FROM [sys].[objects] o
+           WHERE [o].[type] = 'U'
+           AND [o].[is_ms_shipped] = 0
+           AND [o].[object_id] NOT IN (SELECT [ep].[major_id]
+              FROM [sys].[extended_properties] AS [ep]
+              WHERE [ep].[minor_id] = 0
+                  AND [ep].[class] = 1
+                  AND [ep].[name] = N'microsoft_database_tools_support'
+          )
+      )
+      SELECT 1 ELSE SELECT 0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [users] AS [u]) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5085
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\Darrly\source\repos\Event_management Final
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[role_id], [r].[description], [r].[role_name]
+      FROM [roles] AS [r]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [u].[user_id], [u].[department], [u].[email], [u].[first_name], [u].[joined_date], [u].[last_name], [u].[password_hash], [u].[phone], [u].[role_id], [u].[status], [u].[username]
+      FROM [users] AS [u]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[category_id], [c].[category_name], [c].[color_code], [c].[description]
+      FROM [categories] AS [c]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [v].[venue_id], [v].[address_line], [v].[capacity], [v].[city], [v].[venue_name], [v].[venue_type]
+      FROM [venues] AS [v]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [e].[event_id], [e].[capacity], [e].[category_id], [e].[description], [e].[end_date], [e].[event_status], [e].[organizer_id], [e].[start_date], [e].[start_time], [e].[title], [e].[venue_id], [e0].[seat_type_id], [e0].[event_id], [e0].[price], [e0].[seat_name]
+      FROM [events] AS [e]
+      LEFT JOIN [event_seat_types] AS [e0] ON [e].[event_id] = [e0].[event_id]
+      ORDER BY [e].[event_id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[booking_id], [b].[booked_at], [b].[booking_status], [b].[email], [b].[event_id], [b].[full_name], [b].[price], [b].[seat_type], [b].[user_id]
+      FROM [bookings] AS [b]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [f].[feedback_id], [f].[event_id], [f].[message], [f].[rating], [f].[submitted_at], [f].[user_id]
+      FROM [feedback] AS [f]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (48ms) [Parameters=[@email='?' (Size = 450), @username='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [users] AS [u]
+              WHERE LOWER([u].[email]) = @email OR LOWER([u].[username]) = @username) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@roleId='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [roles] AS [r]
+              WHERE [r].[role_id] = @roleId) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 4000), @p2='?' (Size = 450), @p3='?' (Size = 4000), @p4='?' (DbType = Date), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 450), @p9='?' (Size = 4000), @p10='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [users] ([user_id], [department], [email], [first_name], [joined_date], [last_name], [password_hash], [phone], [role_id], [status], [username])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Event_management_Final.Services.EmailService[0]
+      Account notification email sent to darrylhaba05+20260421035348@gmail.com.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@email='?' (Size = 450), @username='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [users] AS [u]
+              WHERE LOWER([u].[email]) = @email OR LOWER([u].[username]) = @username) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@roleId='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [roles] AS [r]
+              WHERE [r].[role_id] = @roleId) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (9ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 4000), @p2='?' (Size = 450), @p3='?' (Size = 4000), @p4='?' (DbType = Date), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 450), @p9='?' (Size = 4000), @p10='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [users] ([user_id], [department], [email], [first_name], [joined_date], [last_name], [password_hash], [phone], [role_id], [status], [username])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@email='?' (Size = 450), @username='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [users] AS [u]
+              WHERE LOWER([u].[email]) = @email OR LOWER([u].[username]) = @username) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Event_management_Final.Services.EmailService[0]
+      Account notification email sent to inezadarry1@gmail.com.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[role_id], [r].[description], [r].[role_name]
+      FROM [roles] AS [r]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [u].[user_id], [u].[department], [u].[email], [u].[first_name], [u].[joined_date], [u].[last_name], [u].[password_hash], [u].[phone], [u].[role_id], [u].[status], [u].[username]
+      FROM [users] AS [u]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[category_id], [c].[category_name], [c].[color_code], [c].[description]
+      FROM [categories] AS [c]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [v].[venue_id], [v].[address_line], [v].[capacity], [v].[city], [v].[venue_name], [v].[venue_type]
+      FROM [venues] AS [v]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@userId='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [e].[event_id], [e].[capacity], [e].[category_id], [e].[description], [e].[end_date], [e].[event_status], [e].[organizer_id], [e].[start_date], [e].[start_time], [e].[title], [e].[venue_id], [e0].[seat_type_id], [e0].[event_id], [e0].[price], [e0].[seat_name]
+      FROM [events] AS [e]
+      LEFT JOIN [event_seat_types] AS [e0] ON [e].[event_id] = [e0].[event_id]
+      WHERE [e].[organizer_id] = @userId
+      ORDER BY [e].[event_id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[booking_id], [b].[booked_at], [b].[booking_status], [b].[email], [b].[event_id], [b].[full_name], [b].[price], [b].[seat_type], [b].[user_id]
+      FROM [bookings] AS [b]
+      WHERE 0 = 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [f].[feedback_id], [f].[event_id], [f].[message], [f].[rating], [f].[submitted_at], [f].[user_id]
+      FROM [feedback] AS [f]
+      WHERE 0 = 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (DbType = Int32), @p2='?' (Size = 450), @p3='?' (Size = 4000), @p4='?' (DbType = Date), @p5='?' (Size = 4000), @p6='?' (Size = 450), @p7='?' (DbType = Date), @p8='?' (DbType = Time), @p9='?' (Size = 4000), @p10='?' (Size = 450), @p11='?' (Size = 450), @p12='?' (Precision = 10) (Scale = 2) (DbType = Decimal), @p13='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [events] ([event_id], [capacity], [category_id], [description], [end_date], [event_status], [organizer_id], [start_date], [start_time], [title], [venue_id])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+      INSERT INTO [event_seat_types] ([event_id], [price], [seat_name])
+      OUTPUT INSERTED.[seat_type_id]
+      VALUES (@p11, @p12, @p13);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@entity_EventId='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT [e1].[event_id], [e1].[capacity], [e1].[category_id], [e1].[description], [e1].[end_date], [e1].[event_status], [e1].[organizer_id], [e1].[start_date], [e1].[start_time], [e1].[title], [e1].[venue_id], [e0].[seat_type_id], [e0].[event_id], [e0].[price], [e0].[seat_name]
+      FROM (
+          SELECT TOP(1) [e].[event_id], [e].[capacity], [e].[category_id], [e].[description], [e].[end_date], [e].[event_status], [e].[organizer_id], [e].[start_date], [e].[start_time], [e].[title], [e].[venue_id]
+          FROM [events] AS [e]
+          WHERE [e].[event_id] = @entity_EventId
+      ) AS [e1]
+      LEFT JOIN [event_seat_types] AS [e0] ON [e1].[event_id] = [e0].[event_id]
+      ORDER BY [e1].[event_id]

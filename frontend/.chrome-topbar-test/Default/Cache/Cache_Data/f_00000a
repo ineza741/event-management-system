@@ -1,0 +1,424 @@
+const _jsxDEV = __vite__cjsImport8_react_jsxDevRuntime["jsxDEV"];import { CalendarDays, HeartHandshake, MapPin, Tags, Ticket } from "/node_modules/.vite/deps/lucide-react.js?v=eb70dcc4";
+import { Link } from "/node_modules/.vite/deps/react-router-dom.js?v=eb70dcc4";
+import StatCard from "/src/components/ui/StatCard.jsx";
+import DataTable from "/src/components/ui/DataTable.jsx";
+import Badge from "/src/components/ui/Badge.jsx?t=1776725860062";
+import { useAppData } from "/src/context/AppDataContext.jsx?t=1776725860463";
+import { useAuth } from "/src/context/AuthContext.jsx?t=1776725860463";
+import { priceLabel, shortDate } from "/src/utils/formatters.js?t=1776725860062";
+var _jsxFileName = "C:/Users/Darrly/Music/frontend/src/pages/dashboards/ClientDashboard.jsx";
+import __vite__cjsImport8_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=eb70dcc4";
+export default function ClientDashboard() {
+	const { currentUser } = useAuth();
+	const { events, bookings, venues, categories, relations } = useAppData();
+	const myBookings = bookings.filter((booking) => booking.userId === currentUser.id);
+	const availableEvents = events.filter((event) => event.status === "Ongoing");
+	const upcomingEvents = events.filter((event) => event.status === "Upcoming");
+	return /* @__PURE__ */ _jsxDEV("div", {
+		className: "page-stack",
+		children: [
+			/* @__PURE__ */ _jsxDEV("div", {
+				className: "page-title",
+				children: [/* @__PURE__ */ _jsxDEV("p", {
+					className: "eyebrow",
+					children: "Client Dashboard"
+				}, void 0, false, {
+					fileName: _jsxFileName,
+					lineNumber: 19,
+					columnNumber: 35
+				}, this), /* @__PURE__ */ _jsxDEV("h1", { children: "Discover and manage your campus events" }, void 0, false, {
+					fileName: _jsxFileName,
+					lineNumber: 19,
+					columnNumber: 78
+				}, this)]
+			}, void 0, true, {
+				fileName: _jsxFileName,
+				lineNumber: 19,
+				columnNumber: 7
+			}, this),
+			/* @__PURE__ */ _jsxDEV("div", {
+				className: "stats-grid three",
+				children: [
+					/* @__PURE__ */ _jsxDEV(StatCard, {
+						title: "Available Events",
+						value: availableEvents.length,
+						detail: "Tickets open now",
+						icon: CalendarDays,
+						tone: "blue"
+					}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 21,
+						columnNumber: 9
+					}, this),
+					/* @__PURE__ */ _jsxDEV(StatCard, {
+						title: "My Bookings",
+						value: myBookings.length,
+						detail: "Personal booking history",
+						icon: Ticket,
+						tone: "green"
+					}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 22,
+						columnNumber: 9
+					}, this),
+					/* @__PURE__ */ _jsxDEV(StatCard, {
+						title: "Venues",
+						value: venues.length,
+						detail: "Across campus",
+						icon: MapPin,
+						tone: "red"
+					}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 23,
+						columnNumber: 9
+					}, this)
+				]
+			}, void 0, true, {
+				fileName: _jsxFileName,
+				lineNumber: 20,
+				columnNumber: 7
+			}, this),
+			/* @__PURE__ */ _jsxDEV("section", {
+				className: "panel",
+				children: [/* @__PURE__ */ _jsxDEV("div", {
+					className: "panel-heading",
+					children: [/* @__PURE__ */ _jsxDEV("div", { children: [/* @__PURE__ */ _jsxDEV("h2", { children: "Available events" }, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 27,
+						columnNumber: 45
+					}, this), /* @__PURE__ */ _jsxDEV("p", { children: "Only ongoing events can be booked by clients." }, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 27,
+						columnNumber: 70
+					}, this)] }, void 0, true, {
+						fileName: _jsxFileName,
+						lineNumber: 27,
+						columnNumber: 40
+					}, this), /* @__PURE__ */ _jsxDEV(CalendarDays, {}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 27,
+						columnNumber: 128
+					}, this)]
+				}, void 0, true, {
+					fileName: _jsxFileName,
+					lineNumber: 27,
+					columnNumber: 9
+				}, this), /* @__PURE__ */ _jsxDEV("div", {
+					className: "event-card-grid embedded-grid",
+					children: availableEvents.map((event) => /* @__PURE__ */ _jsxDEV("article", {
+						className: "event-card",
+						children: [
+							/* @__PURE__ */ _jsxDEV("span", { children: relations.categoryById[event.categoryId]?.name }, void 0, false, {
+								fileName: _jsxFileName,
+								lineNumber: 31,
+								columnNumber: 15
+							}, this),
+							/* @__PURE__ */ _jsxDEV("h3", { children: event.title }, void 0, false, {
+								fileName: _jsxFileName,
+								lineNumber: 32,
+								columnNumber: 15
+							}, this),
+							/* @__PURE__ */ _jsxDEV("p", { children: [
+								relations.venueById[event.venueId]?.name,
+								" - ",
+								shortDate(event.startDate),
+								" to ",
+								shortDate(event.endDate)
+							] }, void 0, true, {
+								fileName: _jsxFileName,
+								lineNumber: 33,
+								columnNumber: 15
+							}, this),
+							/* @__PURE__ */ _jsxDEV("div", {
+								className: "card-row",
+								children: [/* @__PURE__ */ _jsxDEV("strong", { children: priceLabel(event) }, void 0, false, {
+									fileName: _jsxFileName,
+									lineNumber: 34,
+									columnNumber: 41
+								}, this), /* @__PURE__ */ _jsxDEV(Link, {
+									to: `/app/events/${event.id}`,
+									children: "View details"
+								}, void 0, false, {
+									fileName: _jsxFileName,
+									lineNumber: 34,
+									columnNumber: 77
+								}, this)]
+							}, void 0, true, {
+								fileName: _jsxFileName,
+								lineNumber: 34,
+								columnNumber: 15
+							}, this)
+						]
+					}, event.id, true, {
+						fileName: _jsxFileName,
+						lineNumber: 30,
+						columnNumber: 13
+					}, this))
+				}, void 0, false, {
+					fileName: _jsxFileName,
+					lineNumber: 28,
+					columnNumber: 9
+				}, this)]
+			}, void 0, true, {
+				fileName: _jsxFileName,
+				lineNumber: 26,
+				columnNumber: 7
+			}, this),
+			/* @__PURE__ */ _jsxDEV("section", {
+				className: "panel",
+				children: [/* @__PURE__ */ _jsxDEV("div", {
+					className: "panel-heading",
+					children: [/* @__PURE__ */ _jsxDEV("div", { children: [/* @__PURE__ */ _jsxDEV("h2", { children: "Upcoming events" }, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 41,
+						columnNumber: 45
+					}, this), /* @__PURE__ */ _jsxDEV("p", { children: "Preview scheduled events before tickets open." }, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 41,
+						columnNumber: 69
+					}, this)] }, void 0, true, {
+						fileName: _jsxFileName,
+						lineNumber: 41,
+						columnNumber: 40
+					}, this), /* @__PURE__ */ _jsxDEV(Ticket, {}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 41,
+						columnNumber: 127
+					}, this)]
+				}, void 0, true, {
+					fileName: _jsxFileName,
+					lineNumber: 41,
+					columnNumber: 9
+				}, this), /* @__PURE__ */ _jsxDEV("div", {
+					className: "event-card-grid embedded-grid",
+					children: upcomingEvents.slice(0, 3).map((event) => /* @__PURE__ */ _jsxDEV("article", {
+						className: "event-card",
+						children: [
+							/* @__PURE__ */ _jsxDEV("span", { children: relations.categoryById[event.categoryId]?.name }, void 0, false, {
+								fileName: _jsxFileName,
+								lineNumber: 45,
+								columnNumber: 15
+							}, this),
+							/* @__PURE__ */ _jsxDEV("h3", { children: event.title }, void 0, false, {
+								fileName: _jsxFileName,
+								lineNumber: 46,
+								columnNumber: 15
+							}, this),
+							/* @__PURE__ */ _jsxDEV("p", { children: [
+								relations.venueById[event.venueId]?.name,
+								" - starts ",
+								shortDate(event.startDate)
+							] }, void 0, true, {
+								fileName: _jsxFileName,
+								lineNumber: 47,
+								columnNumber: 15
+							}, this),
+							/* @__PURE__ */ _jsxDEV("div", {
+								className: "card-row",
+								children: [/* @__PURE__ */ _jsxDEV("strong", { children: priceLabel(event) }, void 0, false, {
+									fileName: _jsxFileName,
+									lineNumber: 48,
+									columnNumber: 41
+								}, this), /* @__PURE__ */ _jsxDEV(Link, {
+									to: `/app/events/${event.id}`,
+									children: "Details"
+								}, void 0, false, {
+									fileName: _jsxFileName,
+									lineNumber: 48,
+									columnNumber: 77
+								}, this)]
+							}, void 0, true, {
+								fileName: _jsxFileName,
+								lineNumber: 48,
+								columnNumber: 15
+							}, this)
+						]
+					}, event.id, true, {
+						fileName: _jsxFileName,
+						lineNumber: 44,
+						columnNumber: 13
+					}, this))
+				}, void 0, false, {
+					fileName: _jsxFileName,
+					lineNumber: 42,
+					columnNumber: 9
+				}, this)]
+			}, void 0, true, {
+				fileName: _jsxFileName,
+				lineNumber: 40,
+				columnNumber: 7
+			}, this),
+			/* @__PURE__ */ _jsxDEV("section", {
+				className: "split-grid",
+				children: [/* @__PURE__ */ _jsxDEV("div", {
+					className: "panel",
+					children: [/* @__PURE__ */ _jsxDEV("div", {
+						className: "panel-heading",
+						children: [/* @__PURE__ */ _jsxDEV("div", { children: [/* @__PURE__ */ _jsxDEV("h2", { children: "Venues" }, void 0, false, {
+							fileName: _jsxFileName,
+							lineNumber: 56,
+							columnNumber: 47
+						}, this), /* @__PURE__ */ _jsxDEV("p", { children: "Campus locations used in event planning." }, void 0, false, {
+							fileName: _jsxFileName,
+							lineNumber: 56,
+							columnNumber: 62
+						}, this)] }, void 0, true, {
+							fileName: _jsxFileName,
+							lineNumber: 56,
+							columnNumber: 42
+						}, this), /* @__PURE__ */ _jsxDEV(MapPin, {}, void 0, false, {
+							fileName: _jsxFileName,
+							lineNumber: 56,
+							columnNumber: 115
+						}, this)]
+					}, void 0, true, {
+						fileName: _jsxFileName,
+						lineNumber: 56,
+						columnNumber: 11
+					}, this), /* @__PURE__ */ _jsxDEV("div", {
+						className: "mini-list",
+						children: venues.slice(0, 5).map((venue) => /* @__PURE__ */ _jsxDEV("div", { children: [/* @__PURE__ */ _jsxDEV("strong", { children: venue.name }, void 0, false, {
+							fileName: _jsxFileName,
+							lineNumber: 58,
+							columnNumber: 68
+						}, this), /* @__PURE__ */ _jsxDEV("span", { children: [
+							venue.city,
+							" - ",
+							venue.capacity,
+							" capacity"
+						] }, void 0, true, {
+							fileName: _jsxFileName,
+							lineNumber: 58,
+							columnNumber: 97
+						}, this)] }, venue.id, true, {
+							fileName: _jsxFileName,
+							lineNumber: 58,
+							columnNumber: 48
+						}, this))
+					}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 57,
+						columnNumber: 11
+					}, this)]
+				}, void 0, true, {
+					fileName: _jsxFileName,
+					lineNumber: 55,
+					columnNumber: 9
+				}, this), /* @__PURE__ */ _jsxDEV("div", {
+					className: "panel",
+					children: [/* @__PURE__ */ _jsxDEV("div", {
+						className: "panel-heading",
+						children: [/* @__PURE__ */ _jsxDEV("div", { children: [/* @__PURE__ */ _jsxDEV("h2", { children: "Categories" }, void 0, false, {
+							fileName: _jsxFileName,
+							lineNumber: 62,
+							columnNumber: 47
+						}, this), /* @__PURE__ */ _jsxDEV("p", { children: "Types of events available on campus." }, void 0, false, {
+							fileName: _jsxFileName,
+							lineNumber: 62,
+							columnNumber: 66
+						}, this)] }, void 0, true, {
+							fileName: _jsxFileName,
+							lineNumber: 62,
+							columnNumber: 42
+						}, this), /* @__PURE__ */ _jsxDEV(Tags, {}, void 0, false, {
+							fileName: _jsxFileName,
+							lineNumber: 62,
+							columnNumber: 115
+						}, this)]
+					}, void 0, true, {
+						fileName: _jsxFileName,
+						lineNumber: 62,
+						columnNumber: 11
+					}, this), /* @__PURE__ */ _jsxDEV("div", {
+						className: "category-list",
+						children: categories.map((category) => /* @__PURE__ */ _jsxDEV("span", {
+							className: "category-chip",
+							style: { "--chip": category.color },
+							children: category.name
+						}, category.id, false, {
+							fileName: _jsxFileName,
+							lineNumber: 64,
+							columnNumber: 43
+						}, this))
+					}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 63,
+						columnNumber: 11
+					}, this)]
+				}, void 0, true, {
+					fileName: _jsxFileName,
+					lineNumber: 61,
+					columnNumber: 9
+				}, this)]
+			}, void 0, true, {
+				fileName: _jsxFileName,
+				lineNumber: 54,
+				columnNumber: 7
+			}, this),
+			/* @__PURE__ */ _jsxDEV("section", {
+				className: "panel",
+				children: [/* @__PURE__ */ _jsxDEV("div", {
+					className: "panel-heading",
+					children: [/* @__PURE__ */ _jsxDEV("div", { children: [/* @__PURE__ */ _jsxDEV("h2", { children: "My bookings" }, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 70,
+						columnNumber: 45
+					}, this), /* @__PURE__ */ _jsxDEV("p", { children: "Clients can cancel bookings from the bookings page." }, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 70,
+						columnNumber: 65
+					}, this)] }, void 0, true, {
+						fileName: _jsxFileName,
+						lineNumber: 70,
+						columnNumber: 40
+					}, this), /* @__PURE__ */ _jsxDEV(HeartHandshake, {}, void 0, false, {
+						fileName: _jsxFileName,
+						lineNumber: 70,
+						columnNumber: 129
+					}, this)]
+				}, void 0, true, {
+					fileName: _jsxFileName,
+					lineNumber: 70,
+					columnNumber: 9
+				}, this), /* @__PURE__ */ _jsxDEV(DataTable, {
+					columns: [
+						{
+							key: "eventId",
+							label: "Event",
+							render: (row) => relations.eventById[row.eventId]?.title
+						},
+						{
+							key: "bookedAt",
+							label: "Booked",
+							render: (row) => shortDate(row.bookedAt)
+						},
+						{
+							key: "status",
+							label: "Status",
+							render: (row) => /* @__PURE__ */ _jsxDEV(Badge, { children: row.status }, void 0, false, {
+								fileName: _jsxFileName,
+								lineNumber: 71,
+								columnNumber: 255
+							}, this)
+						}
+					],
+					rows: myBookings
+				}, void 0, false, {
+					fileName: _jsxFileName,
+					lineNumber: 71,
+					columnNumber: 9
+				}, this)]
+			}, void 0, true, {
+				fileName: _jsxFileName,
+				lineNumber: 69,
+				columnNumber: 7
+			}, this)
+		]
+	}, void 0, true, {
+		fileName: _jsxFileName,
+		lineNumber: 18,
+		columnNumber: 5
+	}, this);
+}
+
+//# sourceMappingURL=data:application/json;base64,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QUFXLEtBQUssYUFBYSx3QkFBQyxRQUFEO09BQU0sV0FBVTtPQUFnQixPQUFPLEVBQUUsVUFBVSxTQUFTLE9BQU87aUJBQXFCLFNBQVM7T0FBWSxFQUFuQyxTQUFTOzs7O2NBQTBCLENBQUM7TUFDeEk7Ozs7Y0FDRjs7Ozs7YUFDRTs7Ozs7O0dBRVYsd0JBQUMsV0FBRDtJQUFTLFdBQVU7Y0FBbkIsQ0FDRSx3QkFBQyxPQUFEO0tBQUssV0FBVTtlQUFmLENBQStCLHdCQUFDLE9BQUQsYUFBSyx3QkFBQyxNQUFELFlBQUksZUFBZ0I7Ozs7dUNBQUMsS0FBRCxZQUFHLHVEQUF1RDs7OztjQUFNOzs7O3VDQUFDLGdCQUFELEVBQWtCOzs7O2NBQU07Ozs7O2NBQ2hKLHdCQUFDLFdBQUQ7S0FBVyxTQUFTO01BQUM7T0FBRSxLQUFLO09BQVcsT0FBTztPQUFTLFNBQVMsUUFBUSxVQUFVLFVBQVUsSUFBSSxVQUFVO09BQU87TUFBRTtPQUFFLEtBQUs7T0FBWSxPQUFPO09BQVUsU0FBUyxRQUFRLFVBQVUsSUFBSSxTQUFTO09BQUU7TUFBRTtPQUFFLEtBQUs7T0FBVSxPQUFPO09BQVUsU0FBUyxRQUFRLHdCQUFDLE9BQUQsWUFBUSxJQUFJLFFBQWU7Ozs7O09BQUU7TUFBQztLQUFFLE1BQU07S0FBYzs7OzthQUNsUzs7Ozs7O0dBQ04iLCJuYW1lcyI6W10sInNvdXJjZXMiOlsiQ2xpZW50RGFzaGJvYXJkLmpzeCJdLCJ2ZXJzaW9uIjozLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBDYWxlbmRhckRheXMsIEhlYXJ0SGFuZHNoYWtlLCBNYXBQaW4sIFRhZ3MsIFRpY2tldCB9IGZyb20gJ2x1Y2lkZS1yZWFjdCc7XG5pbXBvcnQgeyBMaW5rIH0gZnJvbSAncmVhY3Qtcm91dGVyLWRvbSc7XG5pbXBvcnQgU3RhdENhcmQgZnJvbSAnLi4vLi4vY29tcG9uZW50cy91aS9TdGF0Q2FyZCc7XG5pbXBvcnQgRGF0YVRhYmxlIGZyb20gJy4uLy4uL2NvbXBvbmVudHMvdWkvRGF0YVRhYmxlJztcbmltcG9ydCBCYWRnZSBmcm9tICcuLi8uLi9jb21wb25lbnRzL3VpL0JhZGdlJztcbmltcG9ydCB7IHVzZUFwcERhdGEgfSBmcm9tICcuLi8uLi9jb250ZXh0L0FwcERhdGFDb250ZXh0JztcbmltcG9ydCB7IHVzZUF1dGggfSBmcm9tICcuLi8uLi9jb250ZXh0L0F1dGhDb250ZXh0JztcbmltcG9ydCB7IHByaWNlTGFiZWwsIHNob3J0RGF0ZSB9IGZyb20gJy4uLy4uL3V0aWxzL2Zvcm1hdHRlcnMnO1xuXG5leHBvcnQgZGVmYXVsdCBmdW5jdGlvbiBDbGllbnREYXNoYm9hcmQoKSB7XG4gIGNvbnN0IHsgY3VycmVudFVzZXIgfSA9IHVzZUF1dGgoKTtcbiAgY29uc3QgeyBldmVudHMsIGJvb2tpbmdzLCB2ZW51ZXMsIGNhdGVnb3JpZXMsIHJlbGF0aW9ucyB9ID0gdXNlQXBwRGF0YSgpO1xuICBjb25zdCBteUJvb2tpbmdzID0gYm9va2luZ3MuZmlsdGVyKChib29raW5nKSA9PiBib29raW5nLnVzZXJJZCA9PT0gY3VycmVudFVzZXIuaWQpO1xuICBjb25zdCBhdmFpbGFibGVFdmVudHMgPSBldmVudHMuZmlsdGVyKChldmVudCkgPT4gZXZlbnQuc3RhdHVzID09PSAnT25nb2luZycpO1xuICBjb25zdCB1cGNvbWluZ0V2ZW50cyA9IGV2ZW50cy5maWx0ZXIoKGV2ZW50KSA9PiBldmVudC5zdGF0dXMgPT09ICdVcGNvbWluZycpO1xuXG4gIHJldHVybiAoXG4gICAgPGRpdiBjbGFzc05hbWU9XCJwYWdlLXN0YWNrXCI+XG4gICAgICA8ZGl2IGNsYXNzTmFtZT1cInBhZ2UtdGl0bGVcIj48cCBjbGFzc05hbWU9XCJleWVicm93XCI+Q2xpZW50IERhc2hib2FyZDwvcD48aDE+RGlzY292ZXIgYW5kIG1hbmFnZSB5b3VyIGNhbXB1cyBldmVudHM8L2gxPjwvZGl2PlxuICAgICAgPGRpdiBjbGFzc05hbWU9XCJzdGF0cy1ncmlkIHRocmVlXCI+XG4gICAgICAgIDxTdGF0Q2FyZCB0aXRsZT1cIkF2YWlsYWJsZSBFdmVudHNcIiB2YWx1ZT17YXZhaWxhYmxlRXZlbnRzLmxlbmd0aH0gZGV0YWlsPVwiVGlja2V0cyBvcGVuIG5vd1wiIGljb249e0NhbGVuZGFyRGF5c30gdG9uZT1cImJsdWVcIiAvPlxuICAgICAgICA8U3RhdENhcmQgdGl0bGU9XCJNeSBCb29raW5nc1wiIHZhbHVlPXtteUJvb2tpbmdzLmxlbmd0aH0gZGV0YWlsPVwiUGVyc29uYWwgYm9va2luZyBoaXN0b3J5XCIgaWNvbj17VGlja2V0fSB0b25lPVwiZ3JlZW5cIiAvPlxuICAgICAgICA8U3RhdENhcmQgdGl0bGU9XCJWZW51ZXNcIiB2YWx1ZT17dmVudWVzLmxlbmd0aH0gZGV0YWlsPVwiQWNyb3NzIGNhbXB1c1wiIGljb249e01hcFBpbn0gdG9uZT1cInJlZFwiIC8+XG4gICAgICA8L2Rpdj5cblxuICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPVwicGFuZWxcIj5cbiAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJwYW5lbC1oZWFkaW5nXCI+PGRpdj48aDI+QXZhaWxhYmxlIGV2ZW50czwvaDI+PHA+T25seSBvbmdvaW5nIGV2ZW50cyBjYW4gYmUgYm9va2VkIGJ5IGNsaWVudHMuPC9wPjwvZGl2PjxDYWxlbmRhckRheXMgLz48L2Rpdj5cbiAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJldmVudC1jYXJkLWdyaWQgZW1iZWRkZWQtZ3JpZFwiPlxuICAgICAgICAgIHthdmFpbGFibGVFdmVudHMubWFwKChldmVudCkgPT4gKFxuICAgICAgICAgICAgPGFydGljbGUgY2xhc3NOYW1lPVwiZXZlbnQtY2FyZFwiIGtleT17ZXZlbnQuaWR9PlxuICAgICAgICAgICAgICA8c3Bhbj57cmVsYXRpb25zLmNhdGVnb3J5QnlJZFtldmVudC5jYXRlZ29yeUlkXT8ubmFtZX08L3NwYW4+XG4gICAgICAgICAgICAgIDxoMz57ZXZlbnQudGl0bGV9PC9oMz5cbiAgICAgICAgICAgICAgPHA+e3JlbGF0aW9ucy52ZW51ZUJ5SWRbZXZlbnQudmVudWVJZF0/Lm5hbWV9IC0ge3Nob3J0RGF0ZShldmVudC5zdGFydERhdGUpfSB0byB7c2hvcnREYXRlKGV2ZW50LmVuZERhdGUpfTwvcD5cbiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJjYXJkLXJvd1wiPjxzdHJvbmc+e3ByaWNlTGFiZWwoZXZlbnQpfTwvc3Ryb25nPjxMaW5rIHRvPXtgL2FwcC9ldmVudHMvJHtldmVudC5pZH1gfT5WaWV3IGRldGFpbHM8L0xpbms+PC9kaXY+XG4gICAgICAgICAgICA8L2FydGljbGU+XG4gICAgICAgICAgKSl9XG4gICAgICAgIDwvZGl2PlxuICAgICAgPC9zZWN0aW9uPlxuXG4gICAgICA8c2VjdGlvbiBjbGFzc05hbWU9XCJwYW5lbFwiPlxuICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInBhbmVsLWhlYWRpbmdcIj48ZGl2PjxoMj5VcGNvbWluZyBldmVudHM8L2gyPjxwPlByZXZpZXcgc2NoZWR1bGVkIGV2ZW50cyBiZWZvcmUgdGlja2V0cyBvcGVuLjwvcD48L2Rpdj48VGlja2V0IC8+PC9kaXY+XG4gICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZXZlbnQtY2FyZC1ncmlkIGVtYmVkZGVkLWdyaWRcIj5cbiAgICAgICAgICB7dXBjb21pbmdFdmVudHMuc2xpY2UoMCwgMykubWFwKChldmVudCkgPT4gKFxuICAgICAgICAgICAgPGFydGljbGUgY2xhc3NOYW1lPVwiZXZlbnQtY2FyZFwiIGtleT17ZXZlbnQuaWR9PlxuICAgICAgICAgICAgICA8c3Bhbj57cmVsYXRpb25zLmNhdGVnb3J5QnlJZFtldmVudC5jYXRlZ29yeUlkXT8ubmFtZX08L3NwYW4+XG4gICAgICAgICAgICAgIDxoMz57ZXZlbnQudGl0bGV9PC9oMz5cbiAgICAgICAgICAgICAgPHA+e3JlbGF0aW9ucy52ZW51ZUJ5SWRbZXZlbnQudmVudWVJZF0/Lm5hbWV9IC0gc3RhcnRzIHtzaG9ydERhdGUoZXZlbnQuc3RhcnREYXRlKX08L3A+XG4gICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiY2FyZC1yb3dcIj48c3Ryb25nPntwcmljZUxhYmVsKGV2ZW50KX08L3N0cm9uZz48TGluayB0bz17YC9hcHAvZXZlbnRzLyR7ZXZlbnQuaWR9YH0+RGV0YWlsczwvTGluaz48L2Rpdj5cbiAgICAgICAgICAgIDwvYXJ0aWNsZT5cbiAgICAgICAgICApKX1cbiAgICAgICAgPC9kaXY+XG4gICAgICA8L3NlY3Rpb24+XG5cbiAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT1cInNwbGl0LWdyaWRcIj5cbiAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJwYW5lbFwiPlxuICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicGFuZWwtaGVhZGluZ1wiPjxkaXY+PGgyPlZlbnVlczwvaDI+PHA+Q2FtcHVzIGxvY2F0aW9ucyB1c2VkIGluIGV2ZW50IHBsYW5uaW5nLjwvcD48L2Rpdj48TWFwUGluIC8+PC9kaXY+XG4gICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJtaW5pLWxpc3RcIj5cbiAgICAgICAgICAgIHt2ZW51ZXMuc2xpY2UoMCwgNSkubWFwKCh2ZW51ZSkgPT4gPGRpdiBrZXk9e3ZlbnVlLmlkfT48c3Ryb25nPnt2ZW51ZS5uYW1lfTwvc3Ryb25nPjxzcGFuPnt2ZW51ZS5jaXR5fSAtIHt2ZW51ZS5jYXBhY2l0eX0gY2FwYWNpdHk8L3NwYW4+PC9kaXY+KX1cbiAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgPC9kaXY+XG4gICAgICAgIDxkaXYgY2xhc3NOYW1lPVwicGFuZWxcIj5cbiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInBhbmVsLWhlYWRpbmdcIj48ZGl2PjxoMj5DYXRlZ29yaWVzPC9oMj48cD5UeXBlcyBvZiBldmVudHMgYXZhaWxhYmxlIG9uIGNhbXB1cy48L3A+PC9kaXY+PFRhZ3MgLz48L2Rpdj5cbiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cImNhdGVnb3J5LWxpc3RcIj5cbiAgICAgICAgICAgIHtjYXRlZ29yaWVzLm1hcCgoY2F0ZWdvcnkpID0+IDxzcGFuIGNsYXNzTmFtZT1cImNhdGVnb3J5LWNoaXBcIiBzdHlsZT17eyAnLS1jaGlwJzogY2F0ZWdvcnkuY29sb3IgfX0ga2V5PXtjYXRlZ29yeS5pZH0+e2NhdGVnb3J5Lm5hbWV9PC9zcGFuPil9XG4gICAgICAgICAgPC9kaXY+XG4gICAgICAgIDwvZGl2PlxuICAgICAgPC9zZWN0aW9uPlxuXG4gICAgICA8c2VjdGlvbiBjbGFzc05hbWU9XCJwYW5lbFwiPlxuICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cInBhbmVsLWhlYWRpbmdcIj48ZGl2PjxoMj5NeSBib29raW5nczwvaDI+PHA+Q2xpZW50cyBjYW4gY2FuY2VsIGJvb2tpbmdzIGZyb20gdGhlIGJvb2tpbmdzIHBhZ2UuPC9wPjwvZGl2PjxIZWFydEhhbmRzaGFrZSAvPjwvZGl2PlxuICAgICAgICA8RGF0YVRhYmxlIGNvbHVtbnM9e1t7IGtleTogJ2V2ZW50SWQnLCBsYWJlbDogJ0V2ZW50JywgcmVuZGVyOiAocm93KSA9PiByZWxhdGlvbnMuZXZlbnRCeUlkW3Jvdy5ldmVudElkXT8udGl0bGUgfSwgeyBrZXk6ICdib29rZWRBdCcsIGxhYmVsOiAnQm9va2VkJywgcmVuZGVyOiAocm93KSA9PiBzaG9ydERhdGUocm93LmJvb2tlZEF0KSB9LCB7IGtleTogJ3N0YXR1cycsIGxhYmVsOiAnU3RhdHVzJywgcmVuZGVyOiAocm93KSA9PiA8QmFkZ2U+e3Jvdy5zdGF0dXN9PC9CYWRnZT4gfV19IHJvd3M9e215Qm9va2luZ3N9IC8+XG4gICAgICA8L3NlY3Rpb24+XG4gICAgPC9kaXY+XG4gICk7XG59XG4iXX0=

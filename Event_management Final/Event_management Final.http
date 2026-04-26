@@ -1,0 +1,6 @@
+@Event_management_Final_HostAddress = http://localhost:5161
+
+GET {{Event_management_Final_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

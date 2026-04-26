@@ -1,0 +1,279 @@
+{"kind":"deck","id":"event-management-system-presentation","slideCount":8,"slideSize":{"width":1280,"height":720}}
+{"kind":"slide","slide":1,"id":"zglmdx"}
+{"kind":"slide","slide":2,"id":"jcv14j"}
+{"kind":"slide","slide":3,"id":"1cs33k"}
+{"kind":"slide","slide":4,"id":"csrajo"}
+{"kind":"slide","slide":5,"id":"15wo8r"}
+{"kind":"slide","slide":6,"id":"ion1f4"}
+{"kind":"slide","slide":7,"id":"286637"}
+{"kind":"slide","slide":8,"id":"itnnir"}
+{"kind":"shape","slide":1,"id":"2","role":"background accent","shapeType":"ellipse","bbox":[990,-120,360,360]}
+{"kind":"shape","slide":1,"id":"3","role":"background accent","shapeType":"ellipse","bbox":[-110,510,300,300]}
+{"kind":"shape","slide":1,"id":"4","role":"background card","shapeType":"roundRect","bbox":[860,88,300,182]}
+{"kind":"shape","slide":1,"id":"5","role":"background spark","shapeType":"roundRect","bbox":[920,136,188,14]}
+{"kind":"shape","slide":1,"id":"6","role":"background spark","shapeType":"roundRect","bbox":[920,172,210,10]}
+{"kind":"shape","slide":1,"id":"7","role":"background spark","shapeType":"roundRect","bbox":[920,198,156,10]}
+{"kind":"shape","slide":1,"id":"8","role":"background spark","shapeType":"roundRect","bbox":[920,230,132,34]}
+{"kind":"shape","slide":1,"id":"9","role":"cover accent rule","shapeType":"rect","bbox":[64,86,7,455]}
+{"kind":"textbox","slide":1,"id":"10","role":"kicker","text":"UNIVERSITY FINAL PROJECT","textPreview":"UNIVERSITY FINAL PROJECT","textChars":24,"textLines":1,"bbox":[86,88,520,26]}
+{"kind":"textbox","slide":1,"id":"11","role":"cover title","text":"Event Management System","textPreview":"Event Management System","textChars":23,"textLines":1,"bbox":[82,130,785,184]}
+{"kind":"textbox","slide":1,"id":"12","role":"cover subtitle","text":"A realistic full-stack platform for planning campus events, managing bookings, and presenting analytics across admin, manager, and client roles.","textPreview":"A realistic full-stack platform for planning campus events, managing bookings, and presenting analytics across admin, manager, and client roles.","textChars":144,"textLines":1,"bbox":[86,326,610,86]}
+{"kind":"shape","slide":1,"id":"13","role":"cover moment panel","shapeType":"roundRect","bbox":[86,456,450,92]}
+{"kind":"textbox","slide":1,"id":"14","role":"cover moment","text":"Frontend prototype evolved into a working React + ASP.NET Core + SQL Server solution.","textPreview":"Frontend prototype evolved into a working React + ASP.NET Core + SQL Server solution.","textChars":85,"textLines":1,"bbox":[112,478,336,40]}
+{"kind":"textbox","slide":1,"id":"15","role":"cover author","text":"Presented by Darrly Haba","textPreview":"Presented by Darrly Haba","textChars":24,"textLines":1,"bbox":[86,590,260,22]}
+{"kind":"textbox","slide":1,"id":"16","role":"caption","text":"Event Management System | University Final Project","textPreview":"Event Management System | University Final Project","textChars":50,"textLines":1,"bbox":[64,676,420,18]}
+{"kind":"shape","slide":2,"id":"2","role":"background accent","shapeType":"ellipse","bbox":[990,-120,360,360]}
+{"kind":"shape","slide":2,"id":"3","role":"background accent","shapeType":"ellipse","bbox":[-110,510,300,300]}
+{"kind":"shape","slide":2,"id":"4","role":"background card","shapeType":"roundRect","bbox":[860,88,300,182]}
+{"kind":"shape","slide":2,"id":"5","role":"background spark","shapeType":"roundRect","bbox":[920,136,188,14]}
+{"kind":"shape","slide":2,"id":"6","role":"background spark","shapeType":"roundRect","bbox":[920,172,210,10]}
+{"kind":"shape","slide":2,"id":"7","role":"background spark","shapeType":"roundRect","bbox":[920,198,156,10]}
+{"kind":"shape","slide":2,"id":"8","role":"background spark","shapeType":"roundRect","bbox":[920,230,132,34]}
+{"kind":"shape","slide":2,"id":"9","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":2,"id":"10","role":"header","text":"PROJECT OVERVIEW","textPreview":"PROJECT OVERVIEW","textChars":16,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":2,"id":"11","role":"header","text":"02 / 08","textPreview":"02 / 08","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":2,"id":"12","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":2,"id":"13","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":2,"id":"14","role":"title","text":"The Problem We Solved","textPreview":"The Problem We Solved","textChars":21,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":2,"id":"15","role":"subtitle","text":"Campus teams often rely on scattered tools for event creation, ticket booking, approvals, communication, and reporting.","textPreview":"Campus teams often rely on scattered tools for event creation, ticket booking, approvals, communication, and reporting.","textChars":119,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":2,"id":"16","role":"card panel: Fragmented process","shapeType":"roundRect","bbox":[84,384,355.3333333333333,220]}
+{"kind":"shape","slide":2,"id":"17","role":"card accent: Fragmented process","shapeType":"rect","bbox":[84,384,8,220]}
+{"kind":"shape","slide":2,"id":"18","role":"icon badge","shapeType":"ellipse","bbox":[106,408,54,54]}
+{"kind":"shape","slide":2,"id":"19","role":"icon glyph","shapeType":"rect","bbox":[122,437,6,12]}
+{"kind":"shape","slide":2,"id":"20","role":"icon glyph","shapeType":"rect","bbox":[131,429,6,20]}
+{"kind":"shape","slide":2,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[140,422,6,27]}
+{"kind":"textbox","slide":2,"id":"22","role":"card label","text":"Fragmented process","textPreview":"Fragmented process","textChars":18,"textLines":1,"bbox":[172,406,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"23","role":"card body: Fragmented process","text":"Event requests, bookings, and\nfollow-up reports usually live in\nseparate spreadsheets, forms, and\nemail threads.","textPreview":"Event requests, bookings, and | follow-up reports usually live in | separate spreadsheets, forms, and | email threads.","textChars":112,"textLines":4,"bbox":[108,470,307.3333333333333,112]}
+{"kind":"shape","slide":2,"id":"24","role":"card panel: Role confusion","shapeType":"roundRect","bbox":[463.3333333333333,384,355.3333333333333,220]}
+{"kind":"shape","slide":2,"id":"25","role":"card accent: Role confusion","shapeType":"rect","bbox":[463.3333333333333,384,8,220]}
+{"kind":"shape","slide":2,"id":"26","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,408,54,54]}
+{"kind":"shape","slide":2,"id":"27","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,426,10,10]}
+{"kind":"shape","slide":2,"id":"28","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,435,10,10]}
+{"kind":"shape","slide":2,"id":"29","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,433,19,3]}
+{"kind":"textbox","slide":2,"id":"30","role":"card label","text":"Role confusion","textPreview":"Role confusion","textChars":14,"textLines":1,"bbox":[551.3333333333333,406,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"31","role":"card body: Role confusion","text":"Administrators, event managers,\nand clients need different\npermissions, but many manual\nsystems do not enforce that\nclearly.","textPreview":"Administrators, event managers, | and clients need different | permissions, but many manual | systems do not enforce that | clearly.","textChars":124,"textLines":5,"bbox":[487.3333333333333,470,307.3333333333333,112]}
+{"kind":"shape","slide":2,"id":"32","role":"card panel: Better visibility","shapeType":"roundRect","bbox":[842.6666666666666,384,355.3333333333333,220]}
+{"kind":"shape","slide":2,"id":"33","role":"card accent: Better visibility","shapeType":"rect","bbox":[842.6666666666666,384,8,220]}
+{"kind":"shape","slide":2,"id":"34","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,408,54,54]}
+{"kind":"shape","slide":2,"id":"35","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,423,26,13]}
+{"kind":"shape","slide":2,"id":"36","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,432,26,13]}
+{"kind":"shape","slide":2,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,441,20,10]}
+{"kind":"textbox","slide":2,"id":"38","role":"card label","text":"Better visibility","textPreview":"Better visibility","textChars":17,"textLines":1,"bbox":[930.6666666666666,406,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"39","role":"card body: Better visibility","text":"The system brings events, venues,\ncategories, bookings, feedback,\nand exports into one experience\nwith clear dashboards.","textPreview":"The system brings events, venues, | categories, bookings, feedback, | and exports into one experience | with clear dashboards.","textChars":120,"textLines":4,"bbox":[866.6666666666666,470,307.3333333333333,112]}
+{"kind":"textbox","slide":2,"id":"40","role":"caption","text":"Event Management System | University Final Project","textPreview":"Event Management System | University Final Project","textChars":50,"textLines":1,"bbox":[64,676,420,18]}
+{"kind":"shape","slide":3,"id":"2","role":"background accent","shapeType":"ellipse","bbox":[990,-120,360,360]}
+{"kind":"shape","slide":3,"id":"3","role":"background accent","shapeType":"ellipse","bbox":[-110,510,300,300]}
+{"kind":"shape","slide":3,"id":"4","role":"background card","shapeType":"roundRect","bbox":[860,88,300,182]}
+{"kind":"shape","slide":3,"id":"5","role":"background spark","shapeType":"roundRect","bbox":[920,136,188,14]}
+{"kind":"shape","slide":3,"id":"6","role":"background spark","shapeType":"roundRect","bbox":[920,172,210,10]}
+{"kind":"shape","slide":3,"id":"7","role":"background spark","shapeType":"roundRect","bbox":[920,198,156,10]}
+{"kind":"shape","slide":3,"id":"8","role":"background spark","shapeType":"roundRect","bbox":[920,230,132,34]}
+{"kind":"shape","slide":3,"id":"9","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":3,"id":"10","role":"header","text":"SYSTEM SNAPSHOT","textPreview":"SYSTEM SNAPSHOT","textChars":15,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":3,"id":"11","role":"header","text":"03 / 08","textPreview":"03 / 08","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":3,"id":"12","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":3,"id":"13","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":3,"id":"14","role":"title","text":"Core Modules and Connected Data","textPreview":"Core Modules and Connected Data","textChars":31,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":3,"id":"15","role":"subtitle","text":"The solution represents the main relationships of an event platform while keeping the interface human-readable and easy to navigate.","textPreview":"The solution represents the main relationships of an event platform while keeping the interface human-readable and easy to navigate.","textChars":132,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":3,"id":"16","role":"metric panel: Connected entities","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":3,"id":"17","role":"metric accent: Connected entities","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":3,"id":"18","role":"metric value","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":3,"id":"19","role":"metric label","text":"Connected entities","textPreview":"Connected entities","textChars":18,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":3,"id":"20","role":"metric note","text":"Users, roles, events, bookings, categories, venues, feedback","textPreview":"Users, roles, events, bookings, categories, venues, feedback","textChars":60,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":3,"id":"21","role":"metric panel: User roles","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":3,"id":"22","role":"metric accent: User roles","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":3,"id":"23","role":"metric value","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":3,"id":"24","role":"metric label","text":"User roles","textPreview":"User roles","textChars":10,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":3,"id":"25","role":"metric note","text":"Admin, Event Manager, Client","textPreview":"Admin, Event Manager, Client","textChars":28,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":3,"id":"26","role":"metric panel: Main modules","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":3,"id":"27","role":"metric accent: Main modules","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":3,"id":"28","role":"metric value","text":"8","textPreview":"8","textChars":1,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":3,"id":"29","role":"metric label","text":"Main modules","textPreview":"Main modules","textChars":12,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":3,"id":"30","role":"metric note","text":"Auth, dashboards, users, events, bookings, feedback, reports, settings-ready layout","textPreview":"Auth, dashboards, users, events, bookings, feedback, reports, settings-ready layout","textChars":83,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":3,"id":"31","role":"caption","text":"Event Management System | University Final Project","textPreview":"Event Management System | University Final Project","textChars":50,"textLines":1,"bbox":[64,676,420,18]}
+{"kind":"shape","slide":4,"id":"2","role":"background accent","shapeType":"ellipse","bbox":[990,-120,360,360]}
+{"kind":"shape","slide":4,"id":"3","role":"background accent","shapeType":"ellipse","bbox":[-110,510,300,300]}
+{"kind":"shape","slide":4,"id":"4","role":"background card","shapeType":"roundRect","bbox":[860,88,300,182]}
+{"kind":"shape","slide":4,"id":"5","role":"background spark","shapeType":"roundRect","bbox":[920,136,188,14]}
+{"kind":"shape","slide":4,"id":"6","role":"background spark","shapeType":"roundRect","bbox":[920,172,210,10]}
+{"kind":"shape","slide":4,"id":"7","role":"background spark","shapeType":"roundRect","bbox":[920,198,156,10]}
+{"kind":"shape","slide":4,"id":"8","role":"background spark","shapeType":"roundRect","bbox":[920,230,132,34]}
+{"kind":"shape","slide":4,"id":"9","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":4,"id":"10","role":"header","text":"ARCHITECTURE","textPreview":"ARCHITECTURE","textChars":12,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":4,"id":"11","role":"header","text":"04 / 08","textPreview":"04 / 08","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":4,"id":"12","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":4,"id":"13","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":4,"id":"14","role":"title","text":"Technology Stack","textPreview":"Technology Stack","textChars":16,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":4,"id":"15","role":"subtitle","text":"The project was designed to be presentation-ready on the frontend while remaining easy to connect to a real backend.","textPreview":"The project was designed to be presentation-ready on the frontend while remaining easy to connect to a real backend.","textChars":116,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":4,"id":"16","role":"card panel: Frontend","shapeType":"roundRect","bbox":[84,384,355.3333333333333,220]}
+{"kind":"shape","slide":4,"id":"17","role":"card accent: Frontend","shapeType":"rect","bbox":[84,384,8,220]}
+{"kind":"shape","slide":4,"id":"18","role":"icon badge","shapeType":"ellipse","bbox":[106,408,54,54]}
+{"kind":"shape","slide":4,"id":"19","role":"icon glyph","shapeType":"rect","bbox":[122,437,6,12]}
+{"kind":"shape","slide":4,"id":"20","role":"icon glyph","shapeType":"rect","bbox":[131,429,6,20]}
+{"kind":"shape","slide":4,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[140,422,6,27]}
+{"kind":"textbox","slide":4,"id":"22","role":"card label","text":"Frontend","textPreview":"Frontend","textChars":8,"textLines":1,"bbox":[172,406,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"23","role":"card body: Frontend","text":"React powers the screens, React\nRouter handles navigation, and a\ncustom design system keeps\nlanding, auth, dashboards, tables,\nand forms visually consistent.","textPreview":"React powers the screens, React | Router handles navigation, and a | custom design system keeps | landing, auth, dashboards, tables, | and forms visually consistent.","textChars":157,"textLines":5,"bbox":[108,470,307.3333333333333,112]}
+{"kind":"shape","slide":4,"id":"24","role":"card panel: Backend","shapeType":"roundRect","bbox":[463.3333333333333,384,355.3333333333333,220]}
+{"kind":"shape","slide":4,"id":"25","role":"card accent: Backend","shapeType":"rect","bbox":[463.3333333333333,384,8,220]}
+{"kind":"shape","slide":4,"id":"26","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,408,54,54]}
+{"kind":"shape","slide":4,"id":"27","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,426,10,10]}
+{"kind":"shape","slide":4,"id":"28","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,435,10,10]}
+{"kind":"shape","slide":4,"id":"29","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,433,19,3]}
+{"kind":"textbox","slide":4,"id":"30","role":"card label","text":"Backend","textPreview":"Backend","textChars":7,"textLines":1,"bbox":[551.3333333333333,406,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"31","role":"card body: Backend","text":"ASP.NET Core Web API manages\nauthentication, role checks, CRUD\nendpoints, and report-ready data\nresponses.","textPreview":"ASP.NET Core Web API manages | authentication, role checks, CRUD | endpoints, and report-ready data | responses.","textChars":106,"textLines":4,"bbox":[487.3333333333333,470,307.3333333333333,112]}
+{"kind":"shape","slide":4,"id":"32","role":"card panel: Database","shapeType":"roundRect","bbox":[842.6666666666666,384,355.3333333333333,220]}
+{"kind":"shape","slide":4,"id":"33","role":"card accent: Database","shapeType":"rect","bbox":[842.6666666666666,384,8,220]}
+{"kind":"shape","slide":4,"id":"34","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,408,54,54]}
+{"kind":"shape","slide":4,"id":"35","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,423,26,13]}
+{"kind":"shape","slide":4,"id":"36","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,432,26,13]}
+{"kind":"shape","slide":4,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,441,20,10]}
+{"kind":"textbox","slide":4,"id":"38","role":"card label","text":"Database","textPreview":"Database","textChars":8,"textLines":1,"bbox":[930.6666666666666,406,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"39","role":"card body: Database","text":"SQL Server stores the real project\ndata using a schema that matches\nthe relational structure of the\nevent ecosystem.","textPreview":"SQL Server stores the real project | data using a schema that matches | the relational structure of the | event ecosystem.","textChars":116,"textLines":4,"bbox":[866.6666666666666,470,307.3333333333333,112]}
+{"kind":"textbox","slide":4,"id":"40","role":"caption","text":"Event Management System | University Final Project","textPreview":"Event Management System | University Final Project","textChars":50,"textLines":1,"bbox":[64,676,420,18]}
+{"kind":"shape","slide":5,"id":"2","role":"background accent","shapeType":"ellipse","bbox":[990,-120,360,360]}
+{"kind":"shape","slide":5,"id":"3","role":"background accent","shapeType":"ellipse","bbox":[-110,510,300,300]}
+{"kind":"shape","slide":5,"id":"4","role":"background card","shapeType":"roundRect","bbox":[860,88,300,182]}
+{"kind":"shape","slide":5,"id":"5","role":"background spark","shapeType":"roundRect","bbox":[920,136,188,14]}
+{"kind":"shape","slide":5,"id":"6","role":"background spark","shapeType":"roundRect","bbox":[920,172,210,10]}
+{"kind":"shape","slide":5,"id":"7","role":"background spark","shapeType":"roundRect","bbox":[920,198,156,10]}
+{"kind":"shape","slide":5,"id":"8","role":"background spark","shapeType":"roundRect","bbox":[920,230,132,34]}
+{"kind":"shape","slide":5,"id":"9","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":5,"id":"10","role":"header","text":"ROLE DESIGN","textPreview":"ROLE DESIGN","textChars":11,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":5,"id":"11","role":"header","text":"05 / 08","textPreview":"05 / 08","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":5,"id":"12","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":5,"id":"13","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":5,"id":"14","role":"title","text":"Role-Based Access Control","textPreview":"Role-Based Access Control","textChars":25,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":5,"id":"15","role":"subtitle","text":"Each role sees different screens, actions, and protected routes based on what they are allowed to manage.","textPreview":"Each role sees different screens, actions, and protected routes based on what they are allowed to manage.","textChars":105,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":5,"id":"16","role":"card panel: Admin","shapeType":"roundRect","bbox":[84,384,355.3333333333333,220]}
+{"kind":"shape","slide":5,"id":"17","role":"card accent: Admin","shapeType":"rect","bbox":[84,384,8,220]}
+{"kind":"shape","slide":5,"id":"18","role":"icon badge","shapeType":"ellipse","bbox":[106,408,54,54]}
+{"kind":"shape","slide":5,"id":"19","role":"icon glyph","shapeType":"rect","bbox":[122,437,6,12]}
+{"kind":"shape","slide":5,"id":"20","role":"icon glyph","shapeType":"rect","bbox":[131,429,6,20]}
+{"kind":"shape","slide":5,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[140,422,6,27]}
+{"kind":"textbox","slide":5,"id":"22","role":"card label","text":"Admin","textPreview":"Admin","textChars":5,"textLines":1,"bbox":[172,406,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"23","role":"card body: Admin","text":"Manages users, monitors all events\nand bookings, accesses reports,\nand sees the full operational\npicture.","textPreview":"Manages users, monitors all events | and bookings, accesses reports, | and sees the full operational | picture.","textChars":105,"textLines":4,"bbox":[108,470,307.3333333333333,112]}
+{"kind":"shape","slide":5,"id":"24","role":"card panel: Event Manager","shapeType":"roundRect","bbox":[463.3333333333333,384,355.3333333333333,220]}
+{"kind":"shape","slide":5,"id":"25","role":"card accent: Event Manager","shapeType":"rect","bbox":[463.3333333333333,384,8,220]}
+{"kind":"shape","slide":5,"id":"26","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,408,54,54]}
+{"kind":"shape","slide":5,"id":"27","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,426,10,10]}
+{"kind":"shape","slide":5,"id":"28","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,435,10,10]}
+{"kind":"shape","slide":5,"id":"29","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,433,19,3]}
+{"kind":"textbox","slide":5,"id":"30","role":"card label","text":"Event Manager","textPreview":"Event Manager","textChars":13,"textLines":1,"bbox":[551.3333333333333,406,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"31","role":"card body: Event Manager","text":"Creates and updates only their own\nevents, reviews bookings for those\nevents, and monitors feedback tied\nto their work.","textPreview":"Creates and updates only their own | events, reviews bookings for those | events, and monitors feedback tied | to their work.","textChars":119,"textLines":4,"bbox":[487.3333333333333,470,307.3333333333333,112]}
+{"kind":"shape","slide":5,"id":"32","role":"card panel: Client","shapeType":"roundRect","bbox":[842.6666666666666,384,355.3333333333333,220]}
+{"kind":"shape","slide":5,"id":"33","role":"card accent: Client","shapeType":"rect","bbox":[842.6666666666666,384,8,220]}
+{"kind":"shape","slide":5,"id":"34","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,408,54,54]}
+{"kind":"shape","slide":5,"id":"35","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,423,26,13]}
+{"kind":"shape","slide":5,"id":"36","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,432,26,13]}
+{"kind":"shape","slide":5,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,441,20,10]}
+{"kind":"textbox","slide":5,"id":"38","role":"card label","text":"Client","textPreview":"Client","textChars":6,"textLines":1,"bbox":[930.6666666666666,406,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"39","role":"card body: Client","text":"Browses available events, books\ntickets only when events are\nongoing, cancels personal\nbookings, and submits feedback.","textPreview":"Browses available events, books | tickets only when events are | ongoing, cancels personal | bookings, and submits feedback.","textChars":118,"textLines":4,"bbox":[866.6666666666666,470,307.3333333333333,112]}
+{"kind":"textbox","slide":5,"id":"40","role":"caption","text":"Event Management System | University Final Project","textPreview":"Event Management System | University Final Project","textChars":50,"textLines":1,"bbox":[64,676,420,18]}
+{"kind":"shape","slide":6,"id":"2","role":"background accent","shapeType":"ellipse","bbox":[990,-120,360,360]}
+{"kind":"shape","slide":6,"id":"3","role":"background accent","shapeType":"ellipse","bbox":[-110,510,300,300]}
+{"kind":"shape","slide":6,"id":"4","role":"background card","shapeType":"roundRect","bbox":[860,88,300,182]}
+{"kind":"shape","slide":6,"id":"5","role":"background spark","shapeType":"roundRect","bbox":[920,136,188,14]}
+{"kind":"shape","slide":6,"id":"6","role":"background spark","shapeType":"roundRect","bbox":[920,172,210,10]}
+{"kind":"shape","slide":6,"id":"7","role":"background spark","shapeType":"roundRect","bbox":[920,198,156,10]}
+{"kind":"shape","slide":6,"id":"8","role":"background spark","shapeType":"roundRect","bbox":[920,230,132,34]}
+{"kind":"shape","slide":6,"id":"9","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":6,"id":"10","role":"header","text":"USER EXPERIENCE","textPreview":"USER EXPERIENCE","textChars":15,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":6,"id":"11","role":"header","text":"06 / 08","textPreview":"06 / 08","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":6,"id":"12","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":6,"id":"13","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":6,"id":"14","role":"title","text":"Key Workflows in the System","textPreview":"Key Workflows in the System","textChars":27,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":6,"id":"15","role":"subtitle","text":"The platform was built to demonstrate realistic business flows from account creation all the way to event follow-up.","textPreview":"The platform was built to demonstrate realistic business flows from account creation all the way to event follow-up.","textChars":116,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":6,"id":"16","role":"metric panel: Secure sign up and login","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":6,"id":"17","role":"metric accent: Secure sign up and login","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":6,"id":"18","role":"metric value","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":6,"id":"19","role":"metric label","text":"Secure sign up and login","textPreview":"Secure sign up and login","textChars":24,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":6,"id":"20","role":"metric note","text":"JWT auth, role redirect, email notification after registration","textPreview":"JWT auth, role redirect, email notification after registration","textChars":62,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":6,"id":"21","role":"metric panel: Event and booking lifecycle","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":6,"id":"22","role":"metric accent: Event and booking lifecycle","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":6,"id":"23","role":"metric value","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":6,"id":"24","role":"metric label","text":"Event and booking lifecycle","textPreview":"Event and booking lifecycle","textChars":27,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":6,"id":"25","role":"metric note","text":"Managers publish events, clients book tickets, statuses guide actions","textPreview":"Managers publish events, clients book tickets, statuses guide actions","textChars":69,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":6,"id":"26","role":"metric panel: Feedback and reporting","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":6,"id":"27","role":"metric accent: Feedback and reporting","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":6,"id":"28","role":"metric value","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":6,"id":"29","role":"metric label","text":"Feedback and reporting","textPreview":"Feedback and reporting","textChars":22,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":6,"id":"30","role":"metric note","text":"Users submit feedback while admins and managers review trends and exports","textPreview":"Users submit feedback while admins and managers review trends and exports","textChars":73,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":6,"id":"31","role":"caption","text":"Event Management System | University Final Project","textPreview":"Event Management System | University Final Project","textChars":50,"textLines":1,"bbox":[64,676,420,18]}
+{"kind":"shape","slide":7,"id":"2","role":"background accent","shapeType":"ellipse","bbox":[990,-120,360,360]}
+{"kind":"shape","slide":7,"id":"3","role":"background accent","shapeType":"ellipse","bbox":[-110,510,300,300]}
+{"kind":"shape","slide":7,"id":"4","role":"background card","shapeType":"roundRect","bbox":[860,88,300,182]}
+{"kind":"shape","slide":7,"id":"5","role":"background spark","shapeType":"roundRect","bbox":[920,136,188,14]}
+{"kind":"shape","slide":7,"id":"6","role":"background spark","shapeType":"roundRect","bbox":[920,172,210,10]}
+{"kind":"shape","slide":7,"id":"7","role":"background spark","shapeType":"roundRect","bbox":[920,198,156,10]}
+{"kind":"shape","slide":7,"id":"8","role":"background spark","shapeType":"roundRect","bbox":[920,230,132,34]}
+{"kind":"shape","slide":7,"id":"9","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":7,"id":"10","role":"header","text":"ANALYTICS","textPreview":"ANALYTICS","textChars":9,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":7,"id":"11","role":"header","text":"07 / 08","textPreview":"07 / 08","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":7,"id":"12","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":7,"id":"13","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":7,"id":"14","role":"title","text":"Reports and Decision Support","textPreview":"Reports and Decision Support","textChars":28,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":7,"id":"15","role":"subtitle","text":"The reporting module helps stakeholders understand activity levels, revenue, event mix, and booking outcomes.","textPreview":"The reporting module helps stakeholders understand activity levels, revenue, event mix, and booking outcomes.","textChars":109,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":7,"id":"16","role":"card panel: Filtered views","shapeType":"roundRect","bbox":[84,384,355.3333333333333,220]}
+{"kind":"shape","slide":7,"id":"17","role":"card accent: Filtered views","shapeType":"rect","bbox":[84,384,8,220]}
+{"kind":"shape","slide":7,"id":"18","role":"icon badge","shapeType":"ellipse","bbox":[106,408,54,54]}
+{"kind":"shape","slide":7,"id":"19","role":"icon glyph","shapeType":"rect","bbox":[122,437,6,12]}
+{"kind":"shape","slide":7,"id":"20","role":"icon glyph","shapeType":"rect","bbox":[131,429,6,20]}
+{"kind":"shape","slide":7,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[140,422,6,27]}
+{"kind":"textbox","slide":7,"id":"22","role":"card label","text":"Filtered views","textPreview":"Filtered views","textChars":14,"textLines":1,"bbox":[172,406,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"23","role":"card body: Filtered views","text":"Reports can be filtered by booking\nstatus, category, and date range\nso users can narrow down what\nmatters.","textPreview":"Reports can be filtered by booking | status, category, and date range | so users can narrow down what | matters.","textChars":106,"textLines":4,"bbox":[108,470,307.3333333333333,112]}
+{"kind":"shape","slide":7,"id":"24","role":"card panel: Export ready","shapeType":"roundRect","bbox":[463.3333333333333,384,355.3333333333333,220]}
+{"kind":"shape","slide":7,"id":"25","role":"card accent: Export ready","shapeType":"rect","bbox":[463.3333333333333,384,8,220]}
+{"kind":"shape","slide":7,"id":"26","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,408,54,54]}
+{"kind":"shape","slide":7,"id":"27","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,426,10,10]}
+{"kind":"shape","slide":7,"id":"28","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,435,10,10]}
+{"kind":"shape","slide":7,"id":"29","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,433,19,3]}
+{"kind":"textbox","slide":7,"id":"30","role":"card label","text":"Export ready","textPreview":"Export ready","textChars":12,"textLines":1,"bbox":[551.3333333333333,406,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"31","role":"card body: Export ready","text":"Excel and PDF export actions\ngenerate presentation-ready\noutputs for sharing with\ndepartments and supervisors.","textPreview":"Excel and PDF export actions | generate presentation-ready | outputs for sharing with | departments and supervisors.","textChars":110,"textLines":4,"bbox":[487.3333333333333,470,307.3333333333333,112]}
+{"kind":"shape","slide":7,"id":"32","role":"card panel: Operational insight","shapeType":"roundRect","bbox":[842.6666666666666,384,355.3333333333333,220]}
+{"kind":"shape","slide":7,"id":"33","role":"card accent: Operational insight","shapeType":"rect","bbox":[842.6666666666666,384,8,220]}
+{"kind":"shape","slide":7,"id":"34","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,408,54,54]}
+{"kind":"shape","slide":7,"id":"35","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,423,26,13]}
+{"kind":"shape","slide":7,"id":"36","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,432,26,13]}
+{"kind":"shape","slide":7,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,441,20,10]}
+{"kind":"textbox","slide":7,"id":"38","role":"card label","text":"Operational insight","textPreview":"Operational insight","textChars":19,"textLines":1,"bbox":[930.6666666666666,406,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"39","role":"card body: Operational insight","text":"Dashboards summarize users,\nevents, revenue, bookings, and\nengagement trends in one place.","textPreview":"Dashboards summarize users, | events, revenue, bookings, and | engagement trends in one place.","textChars":90,"textLines":3,"bbox":[866.6666666666666,470,307.3333333333333,112]}
+{"kind":"textbox","slide":7,"id":"40","role":"caption","text":"Event Management System | University Final Project","textPreview":"Event Management System | University Final Project","textChars":50,"textLines":1,"bbox":[64,676,420,18]}
+{"kind":"shape","slide":8,"id":"2","role":"background accent","shapeType":"ellipse","bbox":[990,-120,360,360]}
+{"kind":"shape","slide":8,"id":"3","role":"background accent","shapeType":"ellipse","bbox":[-110,510,300,300]}
+{"kind":"shape","slide":8,"id":"4","role":"background card","shapeType":"roundRect","bbox":[860,88,300,182]}
+{"kind":"shape","slide":8,"id":"5","role":"background spark","shapeType":"roundRect","bbox":[920,136,188,14]}
+{"kind":"shape","slide":8,"id":"6","role":"background spark","shapeType":"roundRect","bbox":[920,172,210,10]}
+{"kind":"shape","slide":8,"id":"7","role":"background spark","shapeType":"roundRect","bbox":[920,198,156,10]}
+{"kind":"shape","slide":8,"id":"8","role":"background spark","shapeType":"roundRect","bbox":[920,230,132,34]}
+{"kind":"shape","slide":8,"id":"9","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":8,"id":"10","role":"header","text":"CONCLUSION","textPreview":"CONCLUSION","textChars":10,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":8,"id":"11","role":"header","text":"08 / 08","textPreview":"08 / 08","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":8,"id":"12","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":8,"id":"13","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":8,"id":"14","role":"title","text":"Project Outcome","textPreview":"Project Outcome","textChars":15,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":8,"id":"15","role":"subtitle","text":"The final result is a polished event platform that demonstrates strong frontend design, real backend integration, and practical role-based workflows.","textPreview":"The final result is a polished event platform that demonstrates strong frontend design, real backend integration, and practical role-based workflows.","textChars":149,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":8,"id":"16","role":"card panel: What it demonstrates","shapeType":"roundRect","bbox":[84,384,355.3333333333333,220]}
+{"kind":"shape","slide":8,"id":"17","role":"card accent: What it demonstrates","shapeType":"rect","bbox":[84,384,8,220]}
+{"kind":"shape","slide":8,"id":"18","role":"icon badge","shapeType":"ellipse","bbox":[106,408,54,54]}
+{"kind":"shape","slide":8,"id":"19","role":"icon glyph","shapeType":"rect","bbox":[122,437,6,12]}
+{"kind":"shape","slide":8,"id":"20","role":"icon glyph","shapeType":"rect","bbox":[131,429,6,20]}
+{"kind":"shape","slide":8,"id":"21","role":"icon glyph","shapeType":"rect","bbox":[140,422,6,27]}
+{"kind":"textbox","slide":8,"id":"22","role":"card label","text":"What it demonstrates","textPreview":"What it demonstrates","textChars":20,"textLines":1,"bbox":[172,406,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"23","role":"card body: What it demonstrates","text":"A complete university project with\nrealistic UI, connected modules,\nCRUD screens, route protection,\nand real database support.","textPreview":"A complete university project with | realistic UI, connected modules, | CRUD screens, route protection, | and real database support.","textChars":126,"textLines":4,"bbox":[108,470,307.3333333333333,112]}
+{"kind":"shape","slide":8,"id":"24","role":"card panel: What makes it strong","shapeType":"roundRect","bbox":[463.3333333333333,384,355.3333333333333,220]}
+{"kind":"shape","slide":8,"id":"25","role":"card accent: What makes it strong","shapeType":"rect","bbox":[463.3333333333333,384,8,220]}
+{"kind":"shape","slide":8,"id":"26","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,408,54,54]}
+{"kind":"shape","slide":8,"id":"27","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,426,10,10]}
+{"kind":"shape","slide":8,"id":"28","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,435,10,10]}
+{"kind":"shape","slide":8,"id":"29","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,433,19,3]}
+{"kind":"textbox","slide":8,"id":"30","role":"card label","text":"What makes it strong","textPreview":"What makes it strong","textChars":20,"textLines":1,"bbox":[551.3333333333333,406,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"31","role":"card body: What makes it strong","text":"The system feels like a working\nproduct: dashboards are populated,\nreports export, sign-up sends\nemail, and data persists in SQL\nServer.","textPreview":"The system feels like a working | product: dashboards are populated, | reports export, sign-up sends | email, and data persists in SQL | Server.","textChars":136,"textLines":5,"bbox":[487.3333333333333,470,307.3333333333333,112]}
+{"kind":"shape","slide":8,"id":"32","role":"card panel: Next step","shapeType":"roundRect","bbox":[842.6666666666666,384,355.3333333333333,220]}
+{"kind":"shape","slide":8,"id":"33","role":"card accent: Next step","shapeType":"rect","bbox":[842.6666666666666,384,8,220]}
+{"kind":"shape","slide":8,"id":"34","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,408,54,54]}
+{"kind":"shape","slide":8,"id":"35","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,423,26,13]}
+{"kind":"shape","slide":8,"id":"36","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,432,26,13]}
+{"kind":"shape","slide":8,"id":"37","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,441,20,10]}
+{"kind":"textbox","slide":8,"id":"38","role":"card label","text":"Next step","textPreview":"Next step","textChars":9,"textLines":1,"bbox":[930.6666666666666,406,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"39","role":"card body: Next step","text":"The project can be extended with\npayments, QR ticket validation,\ncalendar sync, and admin approval\nworkflows if required later.","textPreview":"The project can be extended with | payments, QR ticket validation, | calendar sync, and admin approval | workflows if required later.","textChars":127,"textLines":4,"bbox":[866.6666666666666,470,307.3333333333333,112]}
+{"kind":"textbox","slide":8,"id":"40","role":"caption","text":"Event Management System | University Final Project","textPreview":"Event Management System | University Final Project","textChars":50,"textLines":1,"bbox":[64,676,420,18]}
